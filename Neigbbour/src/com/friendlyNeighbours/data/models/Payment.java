@@ -11,6 +11,7 @@ public class Payment {
         this.contributionName = contributionName;
         this.amount = amount;
         this.paymentDate = LocalDateTime.now();
+
     }
 
     public double getAmount() {
